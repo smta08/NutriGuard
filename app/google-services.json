@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235880142944",
+    "project_id": "nutriguard-e3820",
+    "storage_bucket": "nutriguard-e3820.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235880142944:android:d60adca25febd37b324b05",
+        "android_client_info": {
+          "package_name": "com.taha.nutriguard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJuLu506P20lySpRss3FL_HMUwNExDRYA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

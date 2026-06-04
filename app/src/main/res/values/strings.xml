@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NutriGuard</string>
+    <string name="dashboard_screen">Dashboard Screen</string>
+    <string name="meal_screen">Meal Screen</string>
+    <string name="sleep_screen">Sleep Screen</string>
+    <string name="reports_screen">Reports Screen</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Dashboard"/>
+
+    <item
+        android:id="@+id/nav_meals"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Meals"/>
+
+    <item
+        android:id="@+id/nav_hydration"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Hydration"/>
+
+    <item
+        android:id="@+id/nav_sleep"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="Sleep"/>
+
+    <item
+        android:id="@+id/nav_mood"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="Mood"/>
+
+</menu>
